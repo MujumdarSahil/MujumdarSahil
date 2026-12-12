@@ -116,7 +116,7 @@
       <img width="400" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MujumdarSahil&theme=nightowl&layout=compact&border_radius=5&border_color=A504EB&langs_count=8" />
     </td>
     <td>
-      <img width="600" src="https://github-profile-trophy.vercel.app/?username=MujumdarSahil&theme=nightowl&column=4&no-frame=true" />
+      <img width="600" src="https://github-trophies.vercel.app/?username=MujumdarSahil&theme=nightowl&column=4&no-frame=true" />
     </td>
   </tr>
 </table>
